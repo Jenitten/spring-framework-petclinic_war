@@ -647,5 +647,20 @@
             </build>
         </profile>
    </profiles>
+<distributionManagement>
+    <repository>
+        <id>nexus-releases</id>
+        <url>http://13.207.200.225:8081/repository/doomsdayrepo/</url>
+    </repository>
 
+    <snapshotRepository>
+        <id>nexus-snapshots</id>
+        <url>http://13.207.200.225:8081/repository/doomsdayrepo/</url>
+    </snapshotRepository>
+</distributionManagement>
+
+
+    
+
+    
 </project>
